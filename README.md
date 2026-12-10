@@ -42,42 +42,6 @@ Then open **http://127.0.0.1:8600/?p=eyetap**.
 
 The terminal shows `Evidence-Gated Editor on http://127.0.0.1:8600  |  AI: OpenAI gpt-5-mini`. The PDF compiles by itself when the page opens, which takes a few seconds.
 
-**No API key? Use demo mode:**
-
-```bash
-npm run demo
-```
-
-In demo mode the AI answers are pre-written. They match one paragraph: the ribbon-test movement-time paragraph in step 4. The top bar shows "AI: demo mode".
-
-**Port 8600 already in use?** Run `PORT=8700 npm start` and open http://127.0.0.1:8700/?p=eyetap instead.
-
-## 4. Try it
-
-1. In the file list, open `paper_content.tex`.
-2. Scroll to **User Study 2: Ribbon-shaped Test → Movement time**, around line 206. Click inside the paragraph that starts "We found a significant effect of the interaction method on movement time".
-3. Press **✦ AI edit** (or ⌘K / Ctrl+K), choose "Make this paragraph more compelling", then click **Rewrite and check**.
-4. The **AI review** tab shows:
-   - the changes, with removed text in red and added text in green;
-   - each changed claim, as checked against the evidence: supported, contradicted, not in the evidence, or wording only.
-
-   A typical rewrite says that EyeTAP was significantly faster than voice recognition. The paper found no significant difference, so the claim is flagged as **contradicted**.
-5. For each flagged claim, click the evidence that decides it, then choose **Supports it**, **Contradicts it** or **Doesn't cover it**. You can also click **Other evidence…** to pick any row in the **Evidence** tab.
-6. Then finish the edit in one of these ways:
-   - **Accept edit:** unlocks only when every flagged claim is checked and judged supported.
-   - **✦ Fix with evidence:** the AI corrects the flagged claims, and the result is checked again.
-   - **Edit text:** edit the rewrite by hand. It is checked again.
-   - **× on a single change:** drop that change and keep your original words there. Then click **Check kept changes**.
-   - **Reject:** keep your original text.
-7. After you accept, the PDF recompiles. The **History** tab logs every accepted or rejected edit, with the AI's checks and yours.
-
-Other controls:
-
-| Action | Keys or button |
-|---|---|
-| Recompile the PDF | ⌘S / Ctrl+S, or the **Recompile** button |
-| Show compile errors | **Logs** on the PDF tab |
-| Search all the evidence | the **Evidence** tab |
 
 ## 5. Files
 
@@ -101,11 +65,6 @@ hci_project/
     └── data/*.csv       every result reported in the paper (see data/README.md)
 ```
 
-When the server runs, it creates two folders in the project that are not committed:
-- `projects/eyetap/.build/`: the compiled PDF and LaTeX logs;
-- `projects/eyetap/.ega/history.jsonl`: the edit history.
-
-To reset the paper after testing, restore `projects/eyetap/paper_content.tex` from git.
 
 ## 6. Settings (`.env`)
 
@@ -118,15 +77,8 @@ To reset the paper after testing, restore `projects/eyetap/paper_content.tex` fr
 | `PORT` | `8600` | Server port |
 | `EGA_MOCK` | off | `1` = demo mode (the same as `npm run demo`) |
 
-## 7. Troubleshooting
-
-- **"AI off: no API key"** in the top bar: `.env` is missing, or the key is empty. Fix it and restart the server.
-- **"Could not run latexmk"**: LaTeX is not installed, or `latexmk` is not on your `PATH`.
-- **"Compile failed"**: open **Logs** on the PDF tab, and click an error to jump to the line.
-- **OpenAI error 401 or 429**: the key is wrong, or the account has no credit or hit its rate limit.
 
 ## Credits
 
-The demo paper is the authors' LaTeX source of Parisay, Poullis & Kersten, *EyeTAP: A Novel Technique using Voice Inputs to Address the Midas Touch Problem for Gaze-based Interactions* (arXiv:2002.08455v2, 2020). It is used under its **CC BY 4.0** license. The evidence files in `projects/eyetap/data/` contain only the summary statistics printed in that paper.
+Paper for referece *EyeTAP: A Novel Technique using Voice Inputs to Address the Midas Touch Problem for Gaze-based Interactions* (arXiv:2002.08455v2, 2020). 
 
-CodeMirror (MIT) and PDF.js (Apache 2.0) are bundled in `public/vendor/`.
