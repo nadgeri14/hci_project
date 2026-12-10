@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence-Gated Editor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23138a07'/%3E%3Cpath d='M16 0v16H0z' fill='%23eb811b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/codemirror/codemirror.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo-mark" aria-hidden="true"></span>Evidence-Gated Editor</div>
+    <div class="proj" id="projTitle">Loading…</div>
+    <div class="spacer"></div>
+    <span class="pill" id="aiStatus" title="AI status">AI: …</span>
+    <button class="btn ai" id="aiBtn" title="Rewrite the selected passage with AI (⌘K / Ctrl+K)">✦ AI edit <kbd>⌘K</kbd></button>
+    <button class="btn compile" id="compileBtn" title="Recompile the PDF (⌘S / Ctrl+S)"><span class="spin" hidden></span><span class="lbl">Recompile</span></button>
+  </header>
+
+  <main class="layout" id="layout">
+    <aside class="files">
+      <div class="pane-head">Files</div>
+      <nav id="tree" class="tree" aria-label="Project files"></nav>
+      <div class="files-foot">
+        <div class="legend-title">Evidence the AI is checked against</div>
+        <div class="legend"><span class="dot data"></span>data/*.csv: experimental results</div>
+        <div class="legend"><span class="dot refs"></span>refs.bib: related work</div>
+      </div>
+    </aside>
+
+    <section class="editor">
+      <div class="pane-head"><span id="curFile">—</span><span class="save" id="saveState"></span></div>
+      <div id="cm"></div>
+    </section>
+
+    <div class="gutter" id="gutter" title="Drag to resize"></div>
+
+    <section class="right">
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="pdf" class="on">PDF</button>
+        <button role="tab" data-tab="review">AI review <span class="badge" id="reviewBadge" hidden></span></button>
+        <button role="tab" data-tab="evidence">Evidence</button>
+        <button role="tab" data-tab="history">History</button>
+      </div>
+
+      <div class="tab on" id="tab-pdf">
+        <div class="pdfbar">
+          <span id="pageInfo" class="muted">Not compiled yet</span>
+          <div class="spacer"></div>
+          <button class="mini" id="zoomOut" title="Zoom out">−</button>
+          <button class="mini" id="zoomIn" title="Zoom in">+</button>
+          <button class="mini" id="logsBtn">Logs <span class="badge red" id="logBadge" hidden></span></button>
+        </div>
+        <div id="logs" class="logs" hidden></div>
+        <div id="pdfview" class="pdfview"></div>
+      </div>
+
+      <div class="tab" id="tab-review"></div>
+
+      <div class="tab" id="tab-evidence">
+        <div class="pick-banner" id="pickBanner" hidden></div>
+        <div class="ev-search"><input id="evSearch" type="search" placeholder="Search the evidence (e.g. EyeTAP movement time)"></div>
+        <div id="evList" class="ev-list"></div>
+      </div>
+
+      <div class="tab" id="tab-history"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="aiModal" hidden>
+    <div class="modal-card" role="dialog" aria-labelledby="aiTitle">
+      <h2 id="aiTitle">✦ Ask the AI to edit this passage</h2>
+      <div class="sel-preview" id="selPreview"></div>
+      <label for="aiInstr" class="lab">Instruction</label>
+      <input id="aiInstr" type="text" autocomplete="off" placeholder="e.g. Make this paragraph more compelling">
+      <div class="chips" id="aiChips">
+        <button type="button">Make this paragraph more compelling</button>
+        <button type="button">Make it more concise</button>
+        <button type="button">Improve clarity and flow</button>
+        <button type="button">Strengthen the claims</button>
+        <button type="button">Rewrite for a general audience</button>
+      </div>
+      <p class="muted small">The AI rewrites the passage. Then every changed claim is checked against <b>data/*.csv</b> and <b>refs.bib</b> before you can accept it.</p>
+      <div class="modal-actions">
+        <button class="btn ghost" id="aiCancel">Cancel</button>
+        <button class="btn ai" id="aiGo">Rewrite and check</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/codemirror/codemirror.min.js"></script>
+  <script src="vendor/codemirror/stex.min.js"></script>
+  <script src="vendor/codemirror/searchcursor.min.js"></script>
+  <script src="vendor/codemirror/mark-selection.min.js"></script>
+  <script src="vendor/pdfjs/pdf.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

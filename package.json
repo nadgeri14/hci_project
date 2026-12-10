@@ -1,0 +1,11 @@
+{
+  "name": "evidence-gated-editor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Overleaf-style LaTeX editor where every AI edit is checked against the paper's data and related work before it can be accepted.",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "EGA_MOCK=1 node server.js"
+  },
+  "engines": { "node": ">=22" }
+}

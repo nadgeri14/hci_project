@@ -1,0 +1,10 @@
+id,experiment,measure,test,statistic,p,result,source
+TS01,Matrix-based test,completion time,Two-way repeated measures ANOVA (methods × difficulty levels),"F(12,384)=8.51",< .001,significant effect of interaction method on completion time,"Section 5.1.1, Completion time"
+TS02,Matrix-based test,path cost,Two-way repeated measures ANOVA (methods × difficulty levels),"F(12,384)=2.57",< .05,significant effect of interaction type on path cost,"Section 5.1.2, Path costs of target selections"
+TS03,Dart-based test,distance to target (selection accuracy),One-way repeated measures ANOVA,"F(3,96)=104.92",< 0.001,all eye tracking methods have statistical difference on selection accuracy,"Section 5.2, User Study 2: Dart-based User Study"
+TS04,Ribbon-shaped Fitts' test,movement time,One-way repeated measures ANOVA,"F(3,96)=69.42",< .001,significant effect of the interaction method on movement time,"Section 5.3.1, Movement time"
+TS05,Ribbon-shaped Fitts' test,throughput,One-way repeated measures ANOVA,"F(3,96)=75.13",< .001,significant effect of the interaction method on throughput,"Section 5.3.2, Throughput"
+TS06,Ribbon-shaped Fitts' test,error rate,One-way repeated measures ANOVA,"F(3,96)=27.15",< .001,significant effect of the interaction method on error rates,"Section 5.3.3, Error rates"
+TS07,Circle-shaped Fitts' test,movement time,One-way repeated measures ANOVA,"F(3,96)=67.48",< .001,significant effect of the interaction method on movement time,"Section 5.4.1, Movement time"
+TS08,Circle-shaped Fitts' test,throughput,Two-way repeated measures ANOVA (throughput × variation),"F(3,96)=19.75",< .001,significant effect of the interaction method on throughput,"Section 5.4.2, Throughput"
+TS09,Circle-shaped Fitts' test,error rate,One-way repeated measures ANOVA,"F(3,96)=18.25",< .001,significant effect of the interaction method on error rates,"Section 5.4.3, Error rates"

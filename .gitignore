@@ -1,0 +1,5 @@
+.env
+node_modules/
+projects/*/.build/
+projects/*/.ega/
+.DS_Store

@@ -1,0 +1,46 @@
+id,experiment,measure,method,mean,se,sd,unit,source
+PF01,Matrix-based test,completion time,Mouse,8017.955,645.433,,ms,"Section 5.1.1, Completion time"
+PF02,Matrix-based test,completion time,Dwell-time,11154.830,788.395,,ms,"Section 5.1.1, Completion time"
+PF03,Matrix-based test,completion time,EyeTAP,19998.812,2122.329,,ms,"Section 5.1.1, Completion time"
+PF04,Matrix-based test,completion time,Voice recognition,26904.333,2467.576,,ms,"Section 5.1.1, Completion time"
+PF05,Matrix-based test,path cost (DTW distance to shortest path),Mouse,109.25,3.82,,pixels,"Section 5.1.2, Path costs of target selections"
+PF06,Matrix-based test,path cost (DTW distance to shortest path),Dwell-time,76.73,5.09,,pixels,"Section 5.1.2, Path costs of target selections"
+PF07,Matrix-based test,path cost (DTW distance to shortest path),EyeTAP,84.80,3.59,,pixels,"Section 5.1.2, Path costs of target selections"
+PF08,Matrix-based test,path cost (DTW distance to shortest path),Voice recognition,82.03,4.41,,pixels,"Section 5.1.2, Path costs of target selections"
+PF09,Matrix-based test,number of selection errors (paper states EyeTAP has the highest number of errors; no counts reported),EyeTAP,,,,errors,"Section 5.1.3, Errors in target selections"
+PF10,Dart-based test,distance to target (lower = more accurate),Mouse,7,,,pixels,Figure 8 (value label printed on bar; no number in text; integer as printed)
+PF11,Dart-based test,distance to target (lower = more accurate),Dwell-time,35.30,2.11,,pixels,"Section 5.2, User Study 2: Dart-based User Study"
+PF12,Dart-based test,distance to target (lower = more accurate),EyeTAP,45.11,2.28,,pixels,"Section 5.2, User Study 2: Dart-based User Study"
+PF13,Dart-based test,distance to target (lower = more accurate),Voice recognition,29.27,2.07,,pixels,"Section 5.2, User Study 2: Dart-based User Study"
+PF14,Ribbon-shaped Fitts' test,movement time,Mouse,684.15,16.80,,ms,"Section 5.3.1, Movement time"
+PF15,Ribbon-shaped Fitts' test,movement time,Dwell-time,599.39,18.76,,ms,"Section 5.3.1, Movement time"
+PF16,Ribbon-shaped Fitts' test,movement time,EyeTAP,1794.89,170.90,,ms,"Section 5.3.1, Movement time"
+PF17,Ribbon-shaped Fitts' test,movement time,Voice recognition,2014.20,89.28,,ms,"Section 5.3.1, Movement time"
+PF18,Ribbon-shaped Fitts' test,throughput,Mouse,4.81,0.11,,bits/sec,"Section 5.3.2, Throughput"
+PF19,Ribbon-shaped Fitts' test,throughput,Dwell-time,3.30,0.36,,bits/sec,"Section 5.3.2, Throughput"
+PF20,Ribbon-shaped Fitts' test,throughput,EyeTAP,1.34,0.12,,bits/sec,"Section 5.3.2, Throughput"
+PF21,Ribbon-shaped Fitts' test,throughput,Voice recognition,1.15,0.09,,bits/sec,"Section 5.3.2, Throughput"
+PF22,Ribbon-shaped Fitts' test,error rate,Mouse,0.01,0.005,,errors,"Section 5.3.3, Error rates"
+PF23,Ribbon-shaped Fitts' test,error rate,Dwell-time,0.28,0.03,,errors,"Section 5.3.3, Error rates"
+PF24,Ribbon-shaped Fitts' test,error rate,EyeTAP,0.18,0.02,,errors,"Section 5.3.3, Error rates"
+PF25,Ribbon-shaped Fitts' test,error rate,Voice recognition,0.10,0.02,,errors,"Section 5.3.3, Error rates"
+PF26,Circle-shaped Fitts' test,movement time,Mouse,727.91,46.12,,ms,"Section 5.4.1, Movement time"
+PF27,Circle-shaped Fitts' test,movement time,Dwell-time,638.80,24.35,,ms,"Section 5.4.1, Movement time"
+PF28,Circle-shaped Fitts' test,movement time,EyeTAP,1578.95,95.34,,ms,"Section 5.4.1, Movement time"
+PF29,Circle-shaped Fitts' test,movement time,Voice recognition,2123.35,132.42,,ms,"Section 5.4.1, Movement time"
+PF30,Circle-shaped Fitts' test,throughput,Mouse,4.16,0.18,,bits/sec,"Section 5.4.2, Throughput"
+PF31,Circle-shaped Fitts' test,throughput,Dwell-time,3.20,0.25,,bits/sec,"Section 5.4.2, Throughput"
+PF32,Circle-shaped Fitts' test,throughput,EyeTAP,1.04,0.13,,bits/sec,"Section 5.4.2, Throughput"
+PF33,Circle-shaped Fitts' test,throughput,Voice recognition,1.24,0.07,,bits/sec,"Section 5.4.2, Throughput"
+PF34,Circle-shaped Fitts' test,"throughput, univariate (SDx)",Mouse,4.72,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF35,Circle-shaped Fitts' test,"throughput, univariate (SDx)",Dwell-time,3.91,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF36,Circle-shaped Fitts' test,"throughput, univariate (SDx)",EyeTAP,1.24,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF37,Circle-shaped Fitts' test,"throughput, univariate (SDx)",Voice recognition,1.48,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF38,Circle-shaped Fitts' test,"throughput, bivariate (SDx,y)",Mouse,3.61,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF39,Circle-shaped Fitts' test,"throughput, bivariate (SDx,y)",Dwell-time,2.51,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF40,Circle-shaped Fitts' test,"throughput, bivariate (SDx,y)",EyeTAP,0.84,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF41,Circle-shaped Fitts' test,"throughput, bivariate (SDx,y)",Voice recognition,1.01,,,bits/sec,Figure 13 (value label printed on bar; no number in text)
+PF42,Circle-shaped Fitts' test,error rate,Mouse,0.02,0.01,,errors,"Section 5.4.3, Error rates"
+PF43,Circle-shaped Fitts' test,error rate,Dwell-time,0.23,0.03,,errors,"Section 5.4.3, Error rates"
+PF44,Circle-shaped Fitts' test,error rate,EyeTAP,0.28,0.02,,errors,"Section 5.4.3, Error rates"
+PF45,Circle-shaped Fitts' test,error rate,Voice recognition,0.13,0.02,,errors,"Section 5.4.3, Error rates"

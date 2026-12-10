@@ -1,0 +1,874 @@
+%%% ====================================================================
+%%%  BibTeX-file{
+%%%     author          = "Gerry Murray",
+%%%     version         = "1.2",
+%%%     date            = "2 April 2012",
+%%%     filename        = "acmsmall-sample-bibfile.bib",
+%%%     address         = "ACM, NY",
+%%%     email           = "murray at hq.acm.org",
+%%%     codetable       = "ISO/ASCII",
+%%%     keywords        = "ACM Reference Format, bibliography, citation, references",
+%%%     supported       = "yes",
+%%%     docstring       = "This BibTeX database file contains 'bibdata' entries
+%%%                        that 'match' the examples provided in the Specifications Document
+%%%                        AND, also, 'legacy'-type bibs. It should assist authors in
+%%%                        choosing the 'correct' at-bibtype and necessary bib-fields
+%%%                        so as to obtain the appropriate ACM Reference Format output.
+%%%                        It also contains many 'Standard Abbreviations'. "
+%%%  }
+%%% ====================================================================
+
+% Journals
+
+% First the Full Name is given, then the abbreviation used in the AMS Math
+% Reviews, with an indication if it could not be found there.
+% Note the 2nd overwrites the 1st, so swap them if you want the full name.
+
+ %{AMS}
+ @String{AMSTrans = "American Mathematical Society Translations" }
+ @String{AMSTrans = "Amer. Math. Soc. Transl." }
+ @String{BullAMS = "Bulletin of the American Mathematical Society" }
+ @String{BullAMS = "Bull. Amer. Math. Soc." }
+ @String{ProcAMS = "Proceedings of the American Mathematical Society" }
+ @String{ProcAMS = "Proc. Amer. Math. Soc." }
+ @String{TransAMS = "Transactions of the American Mathematical Society" }
+ @String{TransAMS = "Trans. Amer. Math. Soc." }
+
+ %ACM
+ @String{CACM = "Communications of the {ACM}" }
+ @String{CACM = "Commun. {ACM}" }
+ @String{CompServ = "Comput. Surveys" }
+ @String{JACM = "J. ACM" }
+ @String{ACMMathSoft = "{ACM} Transactions on Mathematical Software" }
+ @String{ACMMathSoft = "{ACM} Trans. Math. Software" }
+ @String{SIGNUM = "{ACM} {SIGNUM} Newsletter" }
+ @String{SIGNUM = "{ACM} {SIGNUM} Newslett." }
+
+ @String{AmerSocio = "American Journal of Sociology" }
+ @String{AmerStatAssoc = "Journal of the American Statistical Association" }
+ @String{AmerStatAssoc = "J. Amer. Statist. Assoc." }
+ @String{ApplMathComp = "Applied Mathematics and Computation" }
+ @String{ApplMathComp = "Appl. Math. Comput." }
+ @String{AmerMathMonthly = "American Mathematical Monthly" }
+ @String{AmerMathMonthly = "Amer. Math. Monthly" }
+ @String{BIT = "{BIT}" }
+ @String{BritStatPsych = "British Journal of Mathematical and Statistical
+          Psychology" }
+ @String{BritStatPsych = "Brit. J. Math. Statist. Psych." }
+ @String{CanMathBull = "Canadian Mathematical Bulletin" }
+ @String{CanMathBull = "Canad. Math. Bull." }
+ @String{CompApplMath = "Journal of Computational and Applied Mathematics" }
+ @String{CompApplMath = "J. Comput. Appl. Math." }
+ @String{CompPhys = "Journal of Computational Physics" }
+ @String{CompPhys = "J. Comput. Phys." }
+ @String{CompStruct = "Computers and Structures" }
+ @String{CompStruct = "Comput. \& Structures" }
+ @String{CompJour = "The Computer Journal" }
+ @String{CompJour = "Comput. J." }
+ @String{CompSysSci = "Journal of Computer and System Sciences" }
+ @String{CompSysSci = "J. Comput. System Sci." }
+ @String{Computing = "Computing" }
+ @String{ContempMath = "Contemporary Mathematics" }
+ @String{ContempMath = "Contemp. Math." }
+ @String{Crelle = "Crelle's Journal" }
+ @String{GiornaleMath = "Giornale di Mathematiche" }
+ @String{GiornaleMath = "Giorn. Mat." } % didn't find in AMS MR., ibid.
+
+ %IEEE
+ @String{Computer = "{IEEE} Computer" }
+ @String{IEEETransComp = "{IEEE} Transactions on Computers" }
+ @String{IEEETransComp = "{IEEE} Trans. Comput." }
+ @String{IEEETransAC = "{IEEE} Transactions on Automatic Control" }
+ @String{IEEETransAC = "{IEEE} Trans. Automat. Control" }
+ @String{IEEESpec = "{IEEE} Spectrum" } % didn't find in AMS MR
+ @String{ProcIEEE = "Proceedings of the {IEEE}" }
+ @String{ProcIEEE = "Proc. {IEEE}" } % didn't find in AMS MR
+ @String{IEEETransAeroElec = "{IEEE} Transactions on Aerospace and Electronic
+     Systems" }
+ @String{IEEETransAeroElec = "{IEEE} Trans. Aerospace Electron. Systems" }
+
+ @String{IMANumerAna = "{IMA} Journal of Numerical Analysis" }
+ @String{IMANumerAna = "{IMA} J. Numer. Anal." }
+ @String{InfProcLet = "Information Processing Letters" }
+ @String{InfProcLet = "Inform. Process. Lett." }
+ @String{InstMathApp = "Journal of the Institute of Mathematics and
+     its Applications" }
+ @String{InstMathApp = "J. Inst. Math. Appl." }
+ @String{IntControl = "International Journal of Control" }
+ @String{IntControl = "Internat. J. Control" }
+ @String{IntNumerEng = "International Journal for Numerical Methods in
+     Engineering" }
+ @String{IntNumerEng = "Internat. J. Numer. Methods Engrg." }
+ @String{IntSuper = "International Journal of Supercomputing Applications" }
+ @String{IntSuper = "Internat. J. Supercomputing Applic." } % didn't find
+%% in AMS MR
+ @String{Kibernetika = "Kibernetika" }
+ @String{JResNatBurStand = "Journal of Research of the National Bureau
+     of Standards" }
+ @String{JResNatBurStand = "J. Res. Nat. Bur. Standards" }
+ @String{LinAlgApp = "Linear Algebra and its Applications" }
+ @String{LinAlgApp = "Linear Algebra Appl." }
+ @String{MathAnaAppl = "Journal of Mathematical Analysis and Applications" }
+ @String{MathAnaAppl = "J. Math. Anal. Appl." }
+ @String{MathAnnalen = "Mathematische Annalen" }
+ @String{MathAnnalen = "Math. Ann." }
+ @String{MathPhys = "Journal of Mathematical Physics" }
+ @String{MathPhys = "J. Math. Phys." }
+ @String{MathComp = "Mathematics of Computation" }
+ @String{MathComp = "Math. Comp." }
+ @String{MathScand = "Mathematica Scandinavica" }
+ @String{MathScand = "Math. Scand." }
+ @String{TablesAidsComp = "Mathematical Tables and Other Aids to Computation" }
+ @String{TablesAidsComp = "Math. Tables Aids Comput." }
+ @String{NumerMath = "Numerische Mathematik" }
+ @String{NumerMath = "Numer. Math." }
+ @String{PacificMath = "Pacific Journal of Mathematics" }
+ @String{PacificMath = "Pacific J. Math." }
+ @String{ParDistComp = "Journal of Parallel and Distributed Computing" }
+ @String{ParDistComp = "J. Parallel and Distrib. Comput." } % didn't find
+%% in AMS MR
+ @String{ParComputing = "Parallel Computing" }
+ @String{ParComputing = "Parallel Comput." }
+ @String{PhilMag = "Philosophical Magazine" }
+ @String{PhilMag = "Philos. Mag." }
+ @String{ProcNAS = "Proceedings of the National Academy of Sciences
+                    of the USA" }
+ @String{ProcNAS = "Proc. Nat. Acad. Sci. U. S. A." }
+ @String{Psychometrika = "Psychometrika" }
+ @String{QuartMath = "Quarterly Journal of Mathematics, Oxford, Series (2)" }
+ @String{QuartMath = "Quart. J. Math. Oxford Ser. (2)" }
+ @String{QuartApplMath = "Quarterly of Applied Mathematics" }
+ @String{QuartApplMath = "Quart. Appl. Math." }
+ @String{RevueInstStat = "Review of the International Statisical Institute" }
+ @String{RevueInstStat = "Rev. Inst. Internat. Statist." }
+
+ %SIAM
+ @String{JSIAM = "Journal of the Society for Industrial and Applied
+     Mathematics" }
+ @String{JSIAM = "J. Soc. Indust. Appl. Math." }
+ @String{JSIAMB = "Journal of the Society for Industrial and Applied
+     Mathematics, Series B, Numerical Analysis" }
+ @String{JSIAMB = "J. Soc. Indust. Appl. Math. Ser. B Numer. Anal." }
+ @String{SIAMAlgMeth = "{SIAM} Journal on Algebraic and Discrete Methods" }
+ @String{SIAMAlgMeth = "{SIAM} J. Algebraic Discrete Methods" }
+ @String{SIAMAppMath = "{SIAM} Journal on Applied Mathematics" }
+ @String{SIAMAppMath = "{SIAM} J. Appl. Math." }
+ @String{SIAMComp = "{SIAM} Journal on Computing" }
+ @String{SIAMComp = "{SIAM} J. Comput." }
+ @String{SIAMMatrix = "{SIAM} Journal on Matrix Analysis and Applications" }
+ @String{SIAMMatrix = "{SIAM} J. Matrix Anal. Appl." }
+ @String{SIAMNumAnal = "{SIAM} Journal on Numerical Analysis" }
+ @String{SIAMNumAnal = "{SIAM} J. Numer. Anal." }
+ @String{SIAMReview = "{SIAM} Review" }
+ @String{SIAMReview = "{SIAM} Rev." }
+ @String{SIAMSciStat = "{SIAM} Journal on Scientific and Statistical
+     Computing" }
+ @String{SIAMSciStat = "{SIAM} J. Sci. Statist. Comput." }
+
+ @String{SoftPracExp = "Software Practice and Experience" }
+ @String{SoftPracExp = "Software Prac. Experience" } % didn't find in AMS MR
+ @String{StatScience = "Statistical Science" }
+ @String{StatScience = "Statist. Sci." }
+ @String{Techno = "Technometrics" }
+ @String{USSRCompMathPhys = "{USSR} Computational Mathematics and Mathematical
+     Physics" }
+ @String{USSRCompMathPhys = "{U. S. S. R.} Comput. Math. and Math. Phys." }
+ @String{VLSICompSys = "Journal of {VLSI} and Computer Systems" }
+ @String{VLSICompSys = "J. {VLSI} Comput. Syst." }
+ @String{ZAngewMathMech = "Zeitschrift fur Angewandte Mathematik und
+     Mechanik" }
+ @String{ZAngewMathMech = "Z. Angew. Math. Mech." }
+ @String{ZAngewMathPhys = "Zeitschrift fur Angewandte Mathematik und Physik" }
+ @String{ZAngewMathPhys = "Z. Angew. Math. Phys." }
+
+% Publishers % ================================================= |
+
+ @String{Academic = "Academic Press" }
+ @String{ACMPress = "{ACM} Press" }
+ @String{AdamHilger = "Adam Hilger" }
+ @String{AddisonWesley = "Addison-Wesley" }
+ @String{AllynBacon = "Allyn and Bacon" }
+ @String{AMS = "American Mathematical Society" }
+ @String{Birkhauser = "Birkha{\"u}ser" }
+ @String{CambridgePress = "Cambridge University Press" }
+ @String{Chelsea = "Chelsea" }
+ @String{ClaredonPress = "Claredon Press" }
+ @String{DoverPub = "Dover Publications" }
+ @String{Eyolles = "Eyolles" }
+ @String{HoltRinehartWinston = "Holt, Rinehart and Winston" }
+ @String{Interscience = "Interscience" }
+ @String{JohnsHopkinsPress = "The Johns Hopkins University Press" }
+ @String{JohnWileySons = "John Wiley and Sons" }
+ @String{Macmillan = "Macmillan" }
+ @String{MathWorks = "The Math Works Inc." }
+ @String{McGrawHill = "McGraw-Hill" }
+ @String{NatBurStd = "National Bureau of Standards" }
+ @String{NorthHolland = "North-Holland" }
+ @String{OxfordPress = "Oxford University Press" }  %address Oxford or London?
+ @String{PergamonPress = "Pergamon Press" }
+ @String{PlenumPress = "Plenum Press" }
+ @String{PrenticeHall = "Prentice-Hall" }
+ @String{SIAMPub = "{SIAM} Publications" }
+ @String{Springer = "Springer-Verlag" }
+ @String{TexasPress = "University of Texas Press" }
+ @String{VanNostrand = "Van Nostrand" }
+ @String{WHFreeman = "W. H. Freeman and Co." }
+
+%Entries
+
+
+@inproceedings{Blui,
+ author = {Patel, Shwetak N. and Abowd, Gregory D.},
+ title = {Blui: Low-cost Localized Blowable User Interfaces},
+ booktitle = {Proceedings of the 20th Annual ACM Symposium on User Interface Software and Technology},
+ series = {UIST '07},
+ year = {2007},
+ isbn = {978-1-59593-679-0},
+ location = {Newport, Rhode Island, USA},
+ pages = {217--220},
+ numpages = {4},
+ url = {http://doi.acm.org/10.1145/1294211.1294250},
+ doi = {10.1145/1294211.1294250},
+ acmid = {1294250},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {blowable user interfaces, hands-free interaction, interaction techniques, interfaces, localization},
+  abstract = {We describe a unique form of hands-free interaction that can be implemented on most commodity computing platforms. Our approach supports blowing at a laptop or computer screen to directly control certain interactive applications. Localization estimates are produced in real-time to determine where on the screen the person is blowing. Our approach relies solely on a single microphone, such as those already embedded in a standard laptop or one placed near a computer monitor, which makes our approach very cost-effective and easy-to-deploy. We show example interaction techniques that leverage this approach.},
+  abstractsource = {OpenAlex}
+}
+
+
+@inproceedings{Cappella,
+ author = {Dey, Anind K. and Hamid, Raffay and Beckmann, Chris and Li, Ian and Hsu, Daniel},
+ title = {A CAPpella: Programming by Demonstration of Context-aware Applications},
+ booktitle = {Proceedings of the SIGCHI Conference on Human Factors in Computing Systems},
+ series = {CHI '04},
+ year = {2004},
+ isbn = {1-58113-702-8},
+ location = {Vienna, Austria},
+ pages = {33--40},
+ numpages = {8},
+ url = {http://doi.acm.org/10.1145/985692.985697},
+ doi = {10.1145/985692.985697},
+ acmid = {985697},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {context-aware computing, end-user programming, programming-by-demonstration, statistical machine learning},
+  abstract = {Context-aware applications are applications that implicitly take their context of use into account by adapting to changes in a user's activities and environments. No one has more intimate knowledge about these activities and environments than end-users themselves. Currently there is no support for end-users to build context-aware applications for these dynamic settings. To address this issue, we present a CAPpella, a programming by demonstration Context-Aware Prototyping environment intended for end-users. Users "program" their desired context-aware behavior (situation and associated action) in situ, without writing any code, by demonstrating it to a CAPpella and by annotating the relevant portions of the demonstration. Using a meeting and medicine-taking scenario, we illustrate how a user can demonstrate different behaviors to a CAPpella. We describe a CAPpella's underlying system to explain how it supports users in building behaviors and present a study of 14 end-users to illustrate its feasibility and usability.},
+  abstractsource = {OpenAlex}
+} 
+
+@inproceedings{DirectManipulationPatternRecognition,
+ author = {Hartmann, Bj\"{o}rn and Abdulla, Leith and Mittal, Manas and Klemmer, Scott R.},
+ title = {Authoring Sensor-based Interactions by Demonstration with Direct Manipulation and Pattern Recognition},
+ booktitle = {Proceedings of the SIGCHI Conference on Human Factors in Computing Systems},
+ series = {CHI '07},
+ year = {2007},
+ isbn = {978-1-59593-593-9},
+ location = {San Jose, California, USA},
+ pages = {145--154},
+ numpages = {10},
+ url = {http://doi.acm.org/10.1145/1240624.1240646},
+ doi = {10.1145/1240624.1240646},
+ acmid = {1240646},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {design tools, pbd, physical computing, sensors},
+  abstract = {Sensors are becoming increasingly important in interaction design. Authoring a sensor-based interaction comprises three steps: choosing and connecting the appropriate hardware, creating application logic, and specifying the relationship between sensor values and application logic. Recent research has successfully addressed the first two issues. However, linking sensor input data to application logic remains an exercise in patience and trial-and-error testing for most designers. This paper introduces techniques for authoring sensor-based interactions by demonstration. A combination of direct manipulation and pattern recognition techniques enables designers to control how demonstrated examples are generalized to interaction rules. This approach emphasizes design exploration by enabling very rapid iterative demonstrate-edit-review cycles. This paper describes the manifestation of these techniques in a design tool, Exemplar, and presents evaluations through a first-use lab study and a theoretical analysis using the Cognitive Dimensions of Notation framework.},
+  abstractsource = {OpenAlex}
+} 
+
+@inproceedings{GazeEverywhere,
+ author = {Schenk, Simon and Dreiser, Marc and Rigoll, Gerhard and Dorr, Michael},
+ title = {GazeEverywhere: Enabling Gaze-only User Interaction on an Unmodified Desktop PC in Everyday Scenarios},
+ booktitle = {Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems},
+ series = {CHI '17},
+ year = {2017},
+ isbn = {978-1-4503-4655-9},
+ location = {Denver, Colorado, USA},
+ pages = {3034--3044},
+ numpages = {11},
+ url = {http://doi.acm.org/10.1145/3025453.3025455},
+ doi = {10.1145/3025453.3025455},
+ acmid = {3025455},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {eye tracking, gaze-based interaction, mouse replacement, smooth pursuit},
+  abstract = {Eye tracking is becoming more and more affordable, and thus gaze has the potential to become a viable input modality for human-computer interaction. We present the GazeEverywhere solution that can replace the mouse with gaze control by adding a transparent layer on top of the system GUI. It comprises three parts: i) the SPOCK interaction method that is based on smooth pursuit eye movements and does not suffer from the Midas touch problem; ii) an online recalibration algorithm that continuously improves gaze-tracking accuracy using the SPOCK target projections as reference points; and iii) an optional hardware setup utilizing head-up display technology to project superimposed dynamic stimuli onto the PC screen where a software modification of the system is not feasible. In validation experiments, we show that GazeEverywhere's throughput according to ISO 9241-9 was improved over dwell time based interaction methods and nearly reached trackpad level. Online recalibration reduced interaction target ('button') size by about 25\%. Finally, a case study showed that users were able to browse the internet and successfully run Wikirace using gaze only, without any plug-ins or other modifications.},
+  abstractsource = {OpenAlex}
+} 
+
+@INPROCEEDINGS{BinocularEyeTracking, 
+author={N. Sidorakis and G. A. Koulieris and K. Mania}, 
+booktitle={2015 IEEE 1st Workshop on Everyday Virtual Reality (WEVR)}, 
+title={Binocular eye-tracking for the control of a 3D immersive multimedia user interface}, 
+year={2015}, 
+volume={}, 
+number={}, 
+pages={15-18}, 
+keywords={gaze tracking;helmet mounted displays;multimedia computing;user interfaces;virtual reality;binocular eye-tracking;3D immersive multimedia user interface;gaze-controlled multimedia user interface;immersive headsets;virtual reality head mounted displays;Oculus Rift;virtual environments;immersive viewing;Three-dimensional displays;Keyboards;User interfaces;Electronic mail;Multimedia communication;Mice;Games;H.5.1 [Information Interfaces and Presentation]: Multimedia Information Systems-Artificial augmented and virtual realities I.3.6 [Computer Graphics]: Methodology and Techniques-Interaction techniques I.3.7 [Computer Graphics]: Three-Dimensional Graphics and Realism-Virtual Reality }, 
+doi={10.1109/WEVR.2015.7151689}, 
+ISSN={}, 
+publisher = {IEEE},
+month={March},
+  abstract = {In this paper, we present an innovative approach to design a gazecontrolled Multimedia User Interface for modern, immersive headsets. The wide-spread availability of consumer grade Virtual Reality Head Mounted Displays such as the Oculus RiftTM transformed VR to a commodity available for everyday use. However, Virtual Environments require new paradigms of User Interfaces, since standard 2D interfaces are designed to be viewed from a static vantage point only, e.g. the computer screen. Additionally, traditional input methods such as the keyboard and mouse are hard to manipulate when the user wears a Head Mounted Display. We present a 3D Multimedia User Interface based on eye-tracking and develop six applications which cover commonly operated actions of everyday computing such as mail composing and multimedia viewing. We perform a user study to evaluate our system by acquiring both quantitative and qualitative data. The study indicated that users make less type errors while operating the eye-controlled interface compared to using the standard keyboard during immersive viewing. Subjects stated that they enjoyed the eye-tracking 3D interface more than the keyboard/mouse combination.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{AmbiGaze,
+ author = {Velloso, Eduardo and Wirth, Markus and Weichel, Christian and Esteves, Augusto and Gellersen, Hans},
+ title = {AmbiGaze: Direct Control of Ambient Devices by Gaze},
+ booktitle = {Proceedings of the 2016 ACM Conference on Designing Interactive Systems},
+ series = {DIS '16},
+ year = {2016},
+ isbn = {978-1-4503-4031-1},
+ location = {Brisbane, QLD, Australia},
+ pages = {812--817},
+ numpages = {6},
+ url = {http://doi.acm.org/10.1145/2901790.2901867},
+ doi = {10.1145/2901790.2901867},
+ acmid = {2901867},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {eye tracking, smart environments, smooth pursuits, ubiquitous computing},
+  abstract = {Eye tracking offers many opportunities for direct device control in smart environments, but issues such as the need for calibration and the Midas touch problem make it impractical. In this paper, we propose AmbiGaze, a smart environment that employs the animation of targets to provide users with direct control of devices by gaze only through smooth pursuit tracking. We propose a design space of means of exposing functionality through movement and illustrate the concept through four prototypes. We evaluated the system in a user study and found that AmbiGaze enables robust gaze-only interaction with many devices, from multiple positions in the environment, in a spontaneous and comfortable manner.},
+  abstractsource = {OpenAlex}
+} 
+
+@INPROCEEDINGS{ProbabilisticDwellTime, 
+author={J. Pi and B. E. Shi}, 
+booktitle={2017 10th International Conference on Human System Interactions (HSI)}, 
+title={Probabilistic adjustment of dwell time for eye typing}, 
+year={2017}, 
+volume={}, 
+number={}, 
+pages={251-257}, 
+keywords={gaze tracking;keyboards;probability;probabilistic dwell time adjustment;eye typing;Midas-touch problem;gaze-based interaction;gaze based selection;Probabilistic logic;Keyboards;Computational modeling;Trajectory;Context modeling;Indexes;Probability distribution;Eye typing;gaze typing;dwell time;eye tracking;human system interaction}, 
+doi={10.1109/HSI.2017.8005041}, 
+ISSN={}, 
+publisher={IEEE},
+month={July},
+  abstract = {Requiring a dwell time before selection is a common way to solve “Midas-touch problem” in gaze-based interaction. Choosing the dwell time involves a tradeoff between unintentional selection for short dwell times and slow text entry for long dwell times. We propose a probabilistic model for gaze based selection, which adjusts the dwell time based on the probability of each letter based on the past letters selected. By reformulating the entire problem of gaze-based selection probabilistically, we can naturally integrate the probability of each character naturally and with very few prior assumptions and very few free parameters. It automatically assigns shorter dwell times to more likely characters and longer dwell times to less likely characters. Our experimental results demonstrate that the proposed technique speeds up typing without loss in accuracy. The concept of this can be generalized to other dwell-based applications, leading to more efficient gaze system interaction.},
+  abstractsource = {OpenAlex}
+}
+
+@article{FocalFixations,
+  title={New solution to the midas touch problem: Identification of visual commands via extraction of focal fixations},
+  author={Velichkovsky, Boris B and Rumyantsev, Mikhail A and Morozov, Mikhail A},
+  journal={Procedia Computer Science},
+  volume={39},
+  pages={75--82},
+  year={2014},
+  publisher={Elsevier},
+  abstract = {Reliable identification of intentional visual commands is a major problem in the development of eye-movements based user interfaces. This work suggests that the presence of focal visual fixations is indicative of visual commands. Two experiments are described which assessed the effectiveness of this approach in a simple gaze-control interface. Identification accuracy was shown to match that of the commonly used dwell time method. Using focal fixations led to less visual fatigue and higher speed of work. Perspectives of using focal fixations for identification of visual commands in various kinds of eye-movements based interfaces are discussed.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{MidasTouchDefinition,
+ author = {Jacob, Robert J. K.},
+ title = {What You Look at is What You Get: Eye Movement-based Interaction Techniques},
+ booktitle = {Proceedings of the SIGCHI Conference on Human Factors in Computing Systems},
+ series = {CHI '90},
+ year = {1990},
+ isbn = {0-201-50932-6},
+ location = {Seattle, Washington, USA},
+ pages = {11--18},
+ numpages = {8},
+ url = {http://doi.acm.org/10.1145/97243.97246},
+ doi = {10.1145/97243.97246},
+ acmid = {97246},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+  abstract = {In seeking hitherto-unused methods by which users and computers can communicate, we investigate the usefulness of eye movements as a fast and convenient auxiliary user-to-computer communication mode. The barrier to exploiting this medium has not been eye-tracking technology but the study of interaction techniques that incorporate eye movements into the user-computer dialogue in a natural and unobtrusive way. This paper discusses some of the human factors and technical considerations that arise in trying to use eye movements as an input medium, describes our approach and the first eye movement-based interaction techniques that we have devised and implemented in our laboratory, and reports our experiences and observations on them.},
+  abstractsource = {OpenAlex}
+} 
+
+@inproceedings{Pursuits,
+ author = {Vidal, M{\'e}lodie and Bulling, Andreas and Gellersen, Hans},
+ title = {Pursuits: Spontaneous Interaction with Displays Based on Smooth Pursuit Eye Movement and Moving Targets},
+ booktitle = {Proceedings of the 2013 ACM International Joint Conference on Pervasive and Ubiquitous Computing},
+ series = {UbiComp '13},
+ year = {2013},
+ isbn = {978-1-4503-1770-2},
+ location = {Zurich, Switzerland},
+ pages = {439--448},
+ numpages = {10},
+ url = {http://doi.acm.org/10.1145/2493432.2493477},
+ doi = {10.1145/2493432.2493477},
+ acmid = {2493477},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {correlation, eye movement, eye-based interfaces, smooth pursuits, spontaneous interaction},
+  abstract = {Although gaze is an attractive modality for pervasive interactions, the real-world implementation of eye-based interfaces poses significant challenges, such as calibration. We present Pursuits, an innovative interaction technique that enables truly spontaneous interaction with eye-based interfaces. A user can simply walk up to the screen and readily interact with moving targets. Instead of being based on gaze location, Pursuits correlates eye pursuit movements with objects dynamically moving on the interface. We evaluate the influence of target speed, number and trajectory and develop guidelines for designing Pursuits-based interfaces. We then describe six realistic usage scenarios and implement three of them to evaluate the method in a usability study and a field study. Our results show that Pursuits is a versatile and robust technique and that users can interact with Pursuits-based interfaces without prior knowledge or preparation phase.},
+  abstractsource = {OpenAlex}
+} 
+
+@article{FaceGestures,
+  title={Fast Human-Computer Interaction by Combining Gaze Pointing and Face Gestures},
+  author={Rozado, David and Niu, Jason and Lochner, Martin},
+  journal={ACM Transactions on Accessible Computing (TACCESS)},
+  volume={10},
+  number={3},
+  pages={10},
+  year={2017},
+  publisher={ACM},
+  abstract = {In this work, we show how our open source accessibility software, the FaceSwitch, can help motor-impaired subjects to efficiently interact with a computer hands-free. The FaceSwitch enhances gaze interaction with video-based face gestures interaction. The emerging multimodal system allows for interaction with a user interface by means of gaze pointing for target selection and facial gestures for target-specific action commands. The FaceSwitch maps facial gestures to specific mouse or keyboard events such as: left mouse click, right mouse click, or page scroll down. Hence, facial gestures serve the purpose of mechanical switches. With this multimodal interaction paradigm, the user gazes at the object in the user interface with which it wants to interact and then triggers a target-specific action by performing a face gesture. Through a rigorous user study, we have obtained quantitative evidence that suggests our proposed interaction paradigm improves the performance of traditional accessibility options, such as gaze-only interaction or gaze with a single mechanical switch interaction while coming close in terms of speed and accuracy with traditional mouse-based interaction. We make the FaceSwitch software freely available to the community so the output of our research can help the target audience.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{GazeGesture2016,
+ author = {B\^{a}ce, Mihai and Lepp\"{a}nen, Teemu and de Gomez, David Gil and Gomez, Argenis Ramirez},
+ title = {ubiGaze: Ubiquitous Augmented Reality Messaging Using Gaze Gestures},
+ booktitle = {SIGGRAPH ASIA 2016 Mobile Graphics and Interactive Applications},
+ series = {SA '16},
+ year = {2016},
+ isbn = {978-1-4503-4551-4},
+ location = {Macau},
+ pages = {11:1--11:5},
+ articleno = {11},
+ numpages = {5},
+ url = {http://doi.acm.org/10.1145/2999508.2999530},
+ doi = {10.1145/2999508.2999530},
+ acmid = {2999530},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {augmented reality, eye tracking, gaze gestures, gesture interaction, messaging},
+  abstract = {We describe ubiGaze, a novel wearable ubiquitous method to augment any real-world object with invisible messages through gaze gestures that lock the message into the object. This enables a context and location dependent messaging service, which users can utilize discreetly and effortlessly. Further, gaze gestures can be used as an authentication method, even when the augmented object is publicly known. We developed a prototype using two wearable devices: a Pupil eye tracker equipped with a scene camera and a Sony Smartwatch 3. The eye tracker follows the users' gaze, the scene camera captures distinct features from the selected real-world object, and the smartwatch provides both input and output modalities for selecting and displaying messages. We describe the concept, design, and implementation of our real-world system. Finally, we discuss research implications and address future work.},
+  abstractsource = {OpenAlex}
+}
+
+@InProceedings{GazeGesture2007,
+author="Drewes, Heiko
+and Schmidt, Albrecht",
+editor="Baranauskas, C{\'e}cilia
+and Palanque, Philippe
+and Abascal, Julio
+and Barbosa, Simone Diniz Junqueira",
+title="Interacting with the Computer Using Gaze Gestures",
+booktitle="Human-Computer Interaction -- INTERACT 2007",
+year="2007",
+publisher="Springer Berlin Heidelberg",
+address="Berlin, Heidelberg",
+pages="475--488",
+abstract="This paper investigates novel ways to direct computers by eye gaze. Instead of using fixations and dwell times, this work focuses on eye motion, in particular gaze gestures. Gaze gestures are insensitive to accuracy problems and immune against calibration shift. A user study indicates that users are able to perform complex gaze gestures intentionally and investigates which gestures occur unintentionally during normal interaction with the computer. Further experiments show how gaze gestures can be integrated into working with standard desktop applications and controlling media devices.",
+isbn="978-3-540-74800-7"
+}
+
+@inproceedings{GazeGesture2012,
+ author = {Hyrskykari, Aulikki and Istance, Howell and Vickers, Stephen},
+ title = {Gaze Gestures or Dwell-based Interaction?},
+ booktitle = {Proceedings of the Symposium on Eye Tracking Research and Applications},
+ series = {ETRA '12},
+ year = {2012},
+ isbn = {978-1-4503-1221-9},
+ location = {Santa Barbara, California},
+ pages = {229--232},
+ numpages = {4},
+ url = {http://doi.acm.org/10.1145/2168556.2168602},
+ doi = {10.1145/2168556.2168602},
+ acmid = {2168602},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {assistive input devices, eye tracking, gaze and gaming, gaze gestures, physically disabled user groups},
+  abstract = {The two cardinal problems recognized with gaze-based interaction techniques are: how to avoid unintentional commands, and how to overcome the limited accuracy of eye tracking. Gaze gestures are a relatively new technique for giving commands, which has the potential to overcome these problems. We present a study that compares gaze gestures with dwell selection as an interaction technique. The study involved 12 participants and was performed in the context of using an actual application. The participants gave commands to a 3D immersive game using gaze gestures and dwell icons. We found that gaze gestures are not only a feasible means of issuing commands in the course of game play, but they also exhibited performance that was at least as good as or better than dwell selections. The gesture condition produced less than half of the errors when compared with the dwell condition. The study shows that gestures provide a robust alternative to dwell-based interaction with the reliance on positional accuracy being substantially reduced.},
+  abstractsource = {OpenAlex}
+} 
+
+@inproceedings{GazeGesture2010,
+ author = {Istance, Howell and Hyrskykari, Aulikki and Immonen, Lauri and Mansikkamaa, Santtu and Vickers, Stephen},
+ title = {Designing Gaze Gestures for Gaming: An Investigation of Performance},
+ booktitle = {Proceedings of the 2010 Symposium on Eye-Tracking Research \&\#38; Applications},
+ series = {ETRA '10},
+ year = {2010},
+ isbn = {978-1-60558-994-7},
+ location = {Austin, Texas},
+ pages = {323--330},
+ numpages = {8},
+ url = {http://doi.acm.org/10.1145/1743666.1743740},
+ doi = {10.1145/1743666.1743740},
+ acmid = {1743740},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {eye tracking, feedback, gaze and gaming, gaze control, gaze gestures},
+  abstract = {To enable people with motor impairments to use gaze control to play online games and take part in virtual communities, new interaction techniques are needed that overcome the limitations of dwell clicking on icons in the games interface. We have investigated gaze gestures as a means of achieving this. We report the results of an experiment with 24 participants that examined performance differences between different gestures. We were able to predict the effect on performance of the numbers of legs in the gesture and the primary direction of eye movement in a gesture. We also report the outcomes of user trials in which 12 experienced gamers used the gaze gesture interface to play World of Warcraft. All participants were able to move around and engage other characters in fighting episodes successfully. Gestures were good for issuing specific commands such as spell casting, and less good for continuous control of movement compared with other gaze interaction techniques we have developed.},
+  abstractsource = {OpenAlex}
+}
+
+@article{FootSwitch,
+  author    = {Vijay Rajanna and
+               Tracy Hammond},
+  title     = {A Gaze-Assisted Multimodal Approach to Rich and Accessible Human-Computer
+               Interaction},
+  journal   = {CoRR},
+  volume    = {abs/1803.04713},
+  year      = {2018},
+  url       = {http://arxiv.org/abs/1803.04713},
+  archivePrefix = {arXiv},
+  eprint    = {1803.04713},
+  timestamp = {Mon, 13 Aug 2018 16:47:08 +0200},
+  biburl    = {https://dblp.org/rec/bib/journals/corr/abs-1803-04713},
+  bibsource = {dblp computer science bibliography, https://dblp.org},
+  abstract = {Recent advancements in eye tracking technology are driving the adoption of gaze-assisted interaction as a rich and accessible human-computer interaction paradigm. Gaze-assisted interaction serves as a contextual, non-invasive, and explicit control method for users without disabilities; for users with motor or speech impairments, text entry by gaze serves as the primary means of communication. Despite significant advantages, gaze-assisted interaction is still not widely accepted because of its inherent limitations: 1) Midas touch, 2) low accuracy for mouse-like interactions, 3) need for repeated calibration, 4) visual fatigue with prolonged usage, 5) lower gaze typing speed, and so on. This dissertation research proposes a gaze-assisted, multimodal, interaction paradigm, and related frameworks and their applications that effectively enable gaze-assisted interactions while addressing many of the current limitations. In this regard, we present four systems that leverage gaze-assisted interaction: 1) a gaze- and foot-operated system for precise point-and-click interactions, 2) a dwell-free, foot-operated gaze typing system. 3) a gaze gesture-based authentication system, and 4) a gaze gesture-based interaction toolkit. In addition, we also present the goals to be achieved, technical approach, and overall contributions of this dissertation research.},
+  abstractsource = {Semantic Scholar}
+}
+
+@INPROCEEDINGS{WheelchairSwitch, 
+author={Y. K. Meena and H. Cecotti and K. Wong-Lin and G. Prasad}, 
+booktitle={2017 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)}, 
+title={A multimodal interface to resolve the Midas-Touch problem in gaze controlled wheelchair}, 
+year={2017}, 
+volume={}, 
+number={}, 
+pages={905-908}, 
+keywords={gaze tracking;graphical user interfaces;handicapped aids;man-machine systems;medical disorders;patient rehabilitation;wheelchairs;multimodal interface;midas-touch problem;human-computer interaction;rehabilitation;gaze controlled powered wheelchair;multimodal graphical user interface;upper-limb mobility;impaired people;daily living activity;portable eye-tracker;low-cost eye-tracker;powered wheelchair system;information transfer rate;Wheelchairs;Graphical user interfaces;Navigation;Portable computers;Visualization;Human computer interaction;Usability;Activities of Daily Living;Disabled Persons;Humans;Touch;User-Computer Interface;Wheelchairs}, 
+doi={10.1109/EMBC.2017.8036971}, 
+ISSN={1558-4615}, 
+Publisher={IEEE},
+month={July},
+  abstract = {Human-computer interaction (HCI) research has been playing an essential role in the field of rehabilitation. The usability of the gaze controlled powered wheelchair is limited due to Midas-Touch problem. In this work, we propose a multimodal graphical user interface (GUI) to control a powered wheelchair that aims to help upper-limb mobility impaired people in daily living activities. The GUI was designed to include a portable and low-cost eye-tracker and a soft-switch wherein the wheelchair can be controlled in three different ways: 1) with a touchpad 2) with an eye-tracker only, and 3) eye-tracker with soft-switch. The interface includes nine different commands (eight directions and stop) and integrated within a powered wheelchair system. We evaluated the performance of the multimodal interface in terms of lap-completion time, the number of commands, and the information transfer rate (ITR) with eight healthy participants. The analysis of the results showed that the eye-tracker with soft-switch provides superior performance with an ITR of 37.77 bits/min among the three different conditions (p<;0.05). Thus, the proposed system provides an effective and economical solution to the Midas-Touch problem and extended usability for the large population of disabled users.},
+  abstractsource = {OpenAlex}
+}
+
+@article{JoystickSwitch,
+  title={Multimodal intelligent eye-gaze tracking system},
+  author={Biswas, Pradipta and Langdon, Pat},
+  journal={International Journal of Human-Computer Interaction},
+  volume={31},
+  number={4},
+  pages={277--294},
+  year={2015},
+  publisher={Taylor \& Francis},
+  abstract = {This article presents a series of user studies to develop a new eye-gaze tracking–based pointing system. We developed a new target prediction model that works for different input modalities and combined the eye-gaze tracking–based pointing with a joystick controller that can reduce pointing and selection times. The system finds important applications in cockpit of combat aircraft and for computer novice users. User studies confirmed that users can perform significantly faster using this new eye-gaze tracking–based system for both military and everyday computing tasks compared to existing input devices. As part of the study it was also found that the amplitude of maximum power component obtained through Fourier Transform of pupil signal significantly correlates with selection times and perceived cognitive load of users in terms of Task Load Index scores.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{GazeAndTouch01,
+ author = {Pfeuffer, Ken and Gellersen, Hans},
+ title = {Gaze and Touch Interaction on Tablets},
+ booktitle = {Proceedings of the 29th Annual Symposium on User Interface Software and Technology},
+ series = {UIST '16},
+ year = {2016},
+ isbn = {978-1-4503-4189-9},
+ location = {Tokyo, Japan},
+ pages = {301--311},
+ numpages = {11},
+ url = {http://doi.acm.org/10.1145/2984511.2984514},
+ doi = {10.1145/2984511.2984514},
+ acmid = {2984514},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {cursor, eye tracking, gaze, indirect input, tablet, touch},
+  abstract = {We explore how gaze can support touch interaction on tablets. When holding the device, the free thumb is normally limited in reach, but can provide an opportunity for indirect touch input. Here we propose gaze and touch input, where touches redirect to the gaze target. This provides whole-screen reachability while only using a single hand for both holding and input. We present a user study comparing this technique to direct-touch, showing that users are slightly slower but can utilise one-handed use with less physical effort. To enable interaction with small targets, we introduce CursorShift, a method that uses gaze to provide users temporal control over cursors during direct-touch interactions. Taken together, users can employ three techniques on tablets: direct-touch, gaze and touch, and cursor input. In three applications, we explore how these techniques can coexist in the same UI and demonstrate how tablet tasks can be performed with thumb-only input of the holding hand, and with it describe novel interaction techniques for gaze based tablet interaction.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{GazeAndTouch02,
+ author = {Pfeuffer, Ken and Alexander, Jason and Gellersen, Hans},
+ title = {Partially-indirect Bimanual Input with Gaze, Pen, and Touch for Pan, Zoom, and Ink Interaction},
+ booktitle = {Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems},
+ series = {CHI '16},
+ year = {2016},
+ isbn = {978-1-4503-3362-7},
+ location = {San Jose, California, USA},
+ pages = {2845--2856},
+ numpages = {12},
+ url = {http://doi.acm.org/10.1145/2858036.2858201},
+ doi = {10.1145/2858036.2858201},
+ acmid = {2858201},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bimanual input, direct and indirect input, gaze, pan and zoom, pen and touch},
+  abstract = {Bimanual pen and touch UIs are mainly based on the direct manipulation paradigm. Alternatively we propose partially-indirect bimanual input, where direct pen input is used with the dominant hand, and indirect-touch input with the non-dominant hand. As direct and indirect inputs do not overlap, users can interact in the same space without interference. We investigate two indirect-touch techniques combined with direct pen input: the first redirects touches to the user's gaze position, and the second redirects touches to the pen position. In this paper, we present an empirical user study where we compare both partially-indirect techniques to direct pen and touch input in bimanual pan, zoom, and ink tasks. Our experimental results show that users are comparatively fast with the indirect techniques, but more accurate as users can dynamically change the zoom-target during indirect zoom gestures. Further our studies reveal that direct and indirect zoom gestures have distinct characteristics regarding spatial use, gestural use, and bimanual parallelism.},
+  abstractsource = {OpenAlex}
+} 
+
+@article{fitts1954information,
+  title={The information capacity of the human motor system in controlling the amplitude of movement.},
+  author={Fitts, Paul M},
+  journal={Journal of experimental psychology},
+  volume={47},
+  number={6},
+  pages={381},
+  year={1954},
+  publisher={American Psychological Association}
+}
+
+% original DTW algorithm
+@ARTICLE{1104847, 
+author={R. Bellman and R. Kalaba}, 
+journal={IRE Transactions on Automatic Control}, 
+title={On adaptive control processes}, 
+year={1959}, 
+volume={4}, 
+number={2}, 
+pages={1-9}, 
+keywords={Adaptive control;Process control;Force control;Control systems;Optimal control;Differential equations;Nonlinear equations;Dynamic programming;Concrete;Random variables}, 
+doi={10.1109/TAC.1959.1104847}, 
+ISSN={0096-199X}, 
+month={November},
+  abstract = {One of the most challenging areas in the field of automatic control is the design of automatic control devices that 'learn' to improve their performamce based upon experience, i.e., that can adapt themselves to circumstances as they find them. The military and commercial implications of such devices are impressive, and interest in the two main areas of research in the field of control, the USA and the USSR, runs high. Unfortunately, though, both theory and construction of adaptive controllers are in their infancy, and some time may pass before they are commonplace. Nonetheless, development at this time of adequate theories of processes of this nature is essential. The purpose of our paper is to show how the functional equation technique of a new mathematical discipline, dynamic programming, can be used in the formulation and solution of a variety of optimization problems concerning the design of adaptive devices. Although, occasionally, a solution in closed form can be obtained, in general, numerical solution via the use of high-speed digital computers is contemplated. We discuss here the closely allied problems of formulating adaptive control processes in precise mathematical terms and of presenting feasible computational algoritbms for determining numerical solutioms. To illustrate the general concepts, consider a system which is governed by the inhomogeneous Van der Pol equation\textbackslash{}ddot\{x\} + \textbackslash{}mu(x\textasciicircum{}\{2\} - 1) \textbackslash{}dot\{x\} + x = r(t), 0 \textbackslash{}leq t \textbackslash{}leq T, wherer(t)is a random function whose statistical properties are only partially known to a feedback control device which seeks to keep the system near the unstable equilibrium statex = 0, \textbackslash{}dot\{x\} = 0. It proposes to do this by selecting the value of μ as a function of the state of the system at timet, and the timetitself. By observing the random processr(t), the controller may, with the passage of time, infer more and more concerning the statistical properties of the functionr(t)and thus may be expected to improve the quality of its control decisions. In this way the controller adapts itself to circumstances as it finds them. The process is thus an interesting example of adaptive control, and, conceivably, with some immediate applications. Lastly, some areas of this general domain requiring additional research are indicated.},
+  abstractsource = {OpenAlex}
+}
+
+% further development of DTW Nr. 1
+@ARTICLE{1163491, 
+author={C. Myers and L. Rabiner and A. Rosenberg}, 
+journal={IEEE Transactions on Acoustics, Speech, and Signal Processing}, 
+title={Performance tradeoffs in dynamic time warping algorithms for isolated word recognition}, 
+year={1980}, 
+volume={28}, 
+number={6}, 
+pages={623-635}, 
+keywords={Heuristic algorithms;Signal processing algorithms;Pattern recognition;Velocity measurement;Speech recognition;Dynamic programming;Databases;Isolation technology;Acoustic testing;Speech processing}, 
+doi={10.1109/TASSP.1980.1163491}, 
+ISSN={0096-3518}, 
+month={December},
+  abstract = {The technique of dynamic programming for the time registration of a reference and a test pattern has found widespread use in the area of isolated word recognition. Recently, a number of variations on the basic time warping algorithm have been proposed by Sakoe and Chiba, and Rabiner, Rosenberg, and Levinson. These algorithms all assume that the test input is the time pattern of a feature vector from an isolated word whose endpoints are known (at least approximately). The major differences in the methods are the global path constraints (i.e., the region of possible warping paths), the local continuity constraints on the path, and the distance weighting and normalization used to give the overall minimum distance. The purpose of this investigation is to study the effects of such variations on the performance of different dynamic time warping algorithms for a realistic speech database. The performance measures that were used include: speed of operation, memory requirements, and recognition accuracy. The results show that both axis orientation and relative length of the reference and the test patterns are important factors in recognition accuracy. Our results suggest a new approach to dynamic time warping for isolated words in which both the reference and test patterns are linearly warped to a fixed length, and then a simplified dynamic time warping algorithm is used to handle the nonlinear component of the time alignment. Results with this new algorithm show performance comparable to or better than that of all other dynamic time warping algorithms that were studied.},
+  abstractsource = {OpenAlex}
+}
+
+% further development of DTW Nr. 2
+@ARTICLE{1163055, 
+author={H. Sakoe and S. Chiba}, 
+journal={IEEE Transactions on Acoustics, Speech, and Signal Processing}, 
+title={Dynamic programming algorithm optimization for spoken word recognition}, 
+year={1978}, 
+volume={26}, 
+number={1}, 
+pages={43-49}, 
+keywords={Dynamic programming;Heuristic algorithms;Fluctuations;Timing;Signal processing algorithms;Speech processing;Pattern matching;Constraint optimization;Feature extraction;Acoustics}, 
+doi={10.1109/TASSP.1978.1163055}, 
+ISSN={0096-3518}, 
+month={February},
+  abstract = {This paper reports on an optimum dynamic progxamming (DP) based time-normalization algorithm for spoken word recognition. First, a general principle of time-normalization is given using time-warping function. Then, two time-normalized distance definitions, called symmetric and asymmetric forms, are derived from the principle. These two forms are compared with each other through theoretical discussions and experimental studies. The symmetric form algorithm superiority is established. A new technique, called slope constraint, is successfully introduced, in which the warping function slope is restricted so as to improve discrimination between words in different categories. The effective slope constraint characteristic is qualitatively analyzed, and the optimum slope constraint condition is determined through experiments. The optimized algorithm is then extensively subjected to experimental comparison with various DP-algorithms, previously applied to spoken word recognition by different research groups. The experiment shows that the present algorithm gives no more than about two-thirds errors, even compared to the best conventional algorithm.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{JitterDefinition,
+ author = {Miniotas, Darius and \v{S}pakov, Oleg and MacKenzie, I. Scott},
+ title = {Eye Gaze Interaction with Expanding Targets},
+ booktitle = {CHI '04 Extended Abstracts on Human Factors in Computing Systems},
+ series = {CHI EA '04},
+ year = {2004},
+ isbn = {1-58113-703-6},
+ location = {Vienna, Austria},
+ pages = {1255--1258},
+ numpages = {4},
+ url = {http://doi.acm.org/10.1145/985921.986037},
+ doi = {10.1145/985921.986037},
+ acmid = {986037},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {eye movements, eye tracking, human performance, pointing},
+  abstract = {Recent evidence on the performance benefits of expanding targets during manual pointing raises a provocative question: Can a similar effect be expected for eye gaze interaction? We present two experiments to examine the benefits of target expansion during an eye-controlled selection task. The second experiment also tested the efficiency of a “grab-and-hold algorithm ” to counteract inherent eye jitter. Results confirm the benefits of target expansion both in pointing speed and accuracy. Additionally, the grab-and-hold algorithm affords a dramatic 57 \% reduction in error rates overall. The reduction is as much as 68 \% for targets subtending 0.35 degrees of visual angle. However, there is a cost which surfaces as a slight increase in movement time (10\%). These findings indicate that target expansion coupled with additional measures to accommodate eye jitter has the potential to make eye gaze a more suitable input modality.},
+  abstractsource = {OpenAlex}
+} 
+
+% smooth pursuit
+@article{Barnes2012,
+	author = {Graham R. Barnes},
+	title = {Rapid learning of pursuit target motion trajectories revealed by responses to randomized transient sinusoids},
+	journal = {Journal of Eye Movement Research},
+	volume = {5},
+	number = {3},
+	year = {2012},	
+	issn = {1995-8692},
+	url = {https://bop.unibe.ch/JEMR/article/view/2337},
+  abstract = {When humans pursue sinusoidal target motion they rapidly learn to track with minimal phase error despite inherent visuo-motor processing delays; prior evidence suggests that prediction might even occur within the first cycle. Here, this has been examined by evoking reactive responses to single cycle stimuli having randomised periodicity and peak velocity. Periodicity was varied within three specific ranges with differing average periodicity. Initial responses in the first half-cycle were remarkably similar within periodicity ranges, irrespective of target velocity or frequency, but differed between ranges. In contrast, in the second half-cycle eye velocity closely matched the target in velocity and timing, irrespective of differences in eye velocity in the first half. Abrupt transitions occurred between first and second half-cycles, consistent with the hypothesis that target motion information is sampled and stored within the first half-cycle, irrespective of actual eye velocity evoked, and then released as a predictive estimate in the second half.},
+  abstractsource = {OpenAlex}
+}
+
+@inproceedings{OrbitsSmartWatch,
+ author = {Esteves, Augusto and Velloso, Eduardo and Bulling, Andreas and Gellersen, Hans},
+ title = {Orbits: Gaze Interaction for Smart Watches Using Smooth Pursuit Eye Movements},
+ booktitle = {Proceedings of the 28th Annual ACM Symposium on User Interface Software \&\#38; Technology},
+ series = {UIST '15},
+ year = {2015},
+ isbn = {978-1-4503-3779-3},
+ location = {Charlotte, NC, USA},
+ pages = {457--466},
+ numpages = {10},
+ url = {http://doi.acm.org/10.1145/2807442.2807499},
+ doi = {10.1145/2807442.2807499},
+ acmid = {2807499},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {eye tracking, gaze input, gaze interaction, pursuits, small devices, small displays, smart watches, wearable computing.},
+  abstract = {We introduce Orbits, a novel gaze interaction technique that enables hands-free input on smart watches. The technique relies on moving controls to leverage the smooth pursuit movements of the eyes and detect whether and at which control the user is looking at. In Orbits, controls include targets that move in a circular trajectory in the face of the watch, and can be selected by following the desired one for a small amount of time. We conducted two user studies to assess the technique's recognition and robustness, which demonstrated how Orbits is robust against false positives triggered by natural eye movements and how it presents a hands-free, high accuracy way of interacting with smart watches using off-the-shelf devices. Finally, we developed three example interfaces built with Orbits: a music player, a notifications face plate and a missed call menu. Despite relying on moving controls -- very unusual in current HCI interfaces -- these were generally well received by participants in a third and final study.},
+  abstractsource = {OpenAlex}
+} 
+
+@MISC{morse_code,
+   author =       {The Editors of Encyclopaedia Britannica},
+   title =        {Morse Code},
+   editor =       {},
+   month =        {March},
+   year =         {2018},
+   url = {https://www.britannica.com/topic/Morse-Code},
+   note =         {[Online; accessed September 14, 2018]},
+}
+
+@misc{nasa_tlx,
+  title =    {NASA Task Load Index (TLX) Paper and Pencil Package},
+  author =   {NASA Human Performance Research Group},
+  journal =  {Moffett Field, CA: NASA-Ames Research Center},
+  url =      {https://humansystems.arc.nasa.gov/groups/TLX/downloads/TLX.pdf},
+  year =     {1986}
+}
+
+@article{nasa_tlx_20,
+author = {Sandra G. Hart},
+title ={Nasa-Task Load Index (NASA-TLX); 20 Years Later},
+journal = {Proceedings of the Human Factors and Ergonomics Society Annual Meeting},
+volume = {50},
+number = {9},
+pages = {904-908},
+year = {2006},
+doi = {10.1177/154193120605000909},
+
+URL = { 
+        https://doi.org/10.1177/154193120605000909
+    
+},
+eprint = { 
+        https://doi.org/10.1177/154193120605000909
+    
+},
+  abstract = {NASA-TLX is a multi-dimensional scale designed to obtain workload estimates from one or more operators while they are performing a task or immediately afterwards. The years of research that preceded subscale selection and the weighted averaging approach resulted in a tool that has proven to be reasonably easy to use and reliably sensitive to experimentally important manipulations over the past 20 years. Its use has spread far beyond its original application (aviation), focus (crew complement), and language (English). This survey of 550 studies in which NASA-TLX was used or reviewed was undertaken to provide a resource for a new generation of users. The goal was to summarize the environments in which it has been applied, the types of activities the raters performed, other variables that were measured that did (or did not) covary, methodological issues, and lessons learned},
+  abstractsource = {OpenAlex}
+}
+
+% design implications for gaze-based applications
+@inproceedings{feit2017toward,
+  title={Toward everyday gaze input: Accuracy and precision of eye tracking and implications for design},
+  author={Feit, Anna Maria and Williams, Shane and Toledo, Arturo and Paradiso, Ann and Kulkarni, Harish and Kane, Shaun and Morris, Meredith Ringel},
+  booktitle={Proceedings of the 2017 Chi conference on human factors in computing systems},
+  pages={1118--1130},
+  year={2017},
+  organization={ACM},
+  abstract = {For eye tracking to become a ubiquitous part of our everyday interaction with computers, we first need to understand its limitations outside rigorously controlled labs, and develop robust applications that can be used by a broad range of users and in various environments. Toward this end, we collected eye tracking data from 80 people in a calibration-style task, using two different trackers in two lighting conditions. We found that accuracy and precision can vary between users and targets more than six-fold, and report on differences between lighting, trackers, and screen regions. We show how such data can be used to determine appropriate target sizes and to optimize the parameters of commonly used filters. We conclude with design recommendations and examples how our findings and methodology can inform the design of error-aware adaptive applications.},
+  abstractsource = {OpenAlex}
+}
+
+% Fitts Study application reference
+@inproceedings{wobbrock2011effects,
+  title={The effects of task dimensionality, endpoint deviation, throughput calculation, and experiment design on pointing measures and models},
+  author={Wobbrock, Jacob O and Shinohara, Kristen and Jansen, Alex},
+  booktitle={Proceedings of the SIGCHI Conference on Human Factors in Computing Systems},
+  pages={1639--1648},
+  year={2011},
+  organization={ACM},
+  abstract = {Fitts' law (1954) characterizes pointing speed-accuracy performance as throughput, whose invariance to target distances (A) and sizes (W) is known. However, it is unknown whether throughput and Fitts' law models in general are invariant to task dimensionality (1-D vs. 2-D), whether univariate (SDx) or bivariate (SDx,y) endpoint deviation is used, whether throughput is calculated using the mean-of-means approach or the slope-inverse approach, or whether Guiard's (2009) Form - Scale experiment design is used instead of fully crossed A-W factors. We empirically investigate the confluence of these issues, finding that Fitts' law is largely invariant across 1-D and 2-D, provided that univariate endpoint deviation (SDx) is used in both, but that for 2-D pointing data, bivariate endpoint deviation (SDx,y) results in better Fitts' law models. Also, the mean-of-means throughput calculation exhibits lower variance across subjects and dimensionalities than the slope-inverse calculation. In light of these and other findings, we offer recommendations for pointing evaluations, especially in 2-D. We also offer an evaluation tool called Fitts Study to facilitate comparisons.},
+  abstractsource = {OpenAlex}
+}
+
+% 500 ms for 'Dwell-Time' method is the best choice
+@incollection{mackenzie2012evaluating,
+  title={Evaluating eye tracking systems for computer input},
+  author={MacKenzie, I Scott},
+  booktitle={Gaze interaction and applications of eye tracking: Advances in assistive technologies},
+  pages={205--225},
+  year={2012},
+  publisher={IGI Global},
+  abstract = {When a human uses an eye tracker for computer control, the eye is called upon to do ‘double duty’. Not only is it an important sensory input channel, it also provides motor responses to control the computer. This chapter discusses methods of evaluating the interaction. When an eye tracker is used for computer input, how well does the interaction function? Can common tasks be carried out efficiently, quickly, accurately? What is the user’s experience? How are alternative interaction methods evaluated and compared to identify those that work well, and deserve further study, and those that work poorly, and should be discarded? These are the sorts of questions that can be answered with a valid and robust methodology for evaluating eye trackers for computer input.},
+  abstractsource = {OpenAlex}
+}
+
+% range of 'Dwell-Time' is 300 to 1100 ms
+@inproceedings{vspakov2004line,
+  title={On-line adjustment of dwell time for target selection by gaze},
+  author={{\v{S}}pakov, Oleg and Miniotas, Darius},
+  booktitle={Proceedings of the third Nordic conference on Human-computer interaction},
+  pages={203--206},
+  year={2004},
+  organization={ACM},
+  abstract = {In eye typing systems, a dwell time that adjusts to the user's natural typing speed is highly desirable. We present an algorithm for on-line adjustment of dwell time developed after detailed analysis of exit time upon selection of virtual keys. Exit time was measured using a wide range of dwell times for key selection (300-1100 ms). The results suggest that there was considerable variability in exit time among users indicating the need for calibration of the algorithm. The algorithm was evaluated in a user study and proved to be efficient. We also discuss the shortcomings of the current algorithm's implementation.},
+  abstractsource = {OpenAlex}
+}
+
+
+% --------------------------------------- Dwell-Time tradeoff #1 -------------------
+@inproceedings{10.1145/1028014.1028045,
+ author = {\v{S}pakov, Oleg and Miniotas, Darius},
+ title = {On-Line Adjustment of Dwell Time for Target Selection by Gaze},
+ year = {2004},
+ isbn = {1581138571},
+ publisher = {Association for Computing Machinery},
+ address = {New York, NY, USA},
+ url = {https://doi.org/10.1145/1028014.1028045},
+ doi = {10.1145/1028014.1028045},
+ booktitle = {Proceedings of the Third Nordic Conference on Human-Computer Interaction},
+ pages = {203–206},
+ numpages = {4},
+ keywords = {text entry, eye movements, virtual keyboards, eye tracking},
+ location = {Tampere, Finland},
+ series = {NordiCHI ’04},
+  abstract = {In eye typing systems, a dwell time that adjusts to the user's natural typing speed is highly desirable. We present an algorithm for on-line adjustment of dwell time developed after detailed analysis of exit time upon selection of virtual keys. Exit time was measured using a wide range of dwell times for key selection (300-1100 ms). The results suggest that there was considerable variability in exit time among users indicating the need for calibration of the algorithm. The algorithm was evaluated in a user study and proved to be efficient. We also discuss the shortcomings of the current algorithm's implementation.},
+  abstractsource = {OpenAlex}
+}
+
+% --------------------------------------- Dwell-Time tradeoff #2 -------------------
+@inproceedings{10.1145/1452392.1452443,
+ author = {Vertegaal, Roel},
+ title = {A Fitts Law Comparison of Eye Tracking and Manual Input in the Selection of Visual Targets},
+ year = {2008},
+ isbn = {9781605581989},
+ publisher = {Association for Computing Machinery},
+ address = {New York, NY, USA},
+ url = {https://doi.org/10.1145/1452392.1452443},
+ doi = {10.1145/1452392.1452443},
+ booktitle = {Proceedings of the 10th International Conference on Multimodal Interfaces},
+ pages = {241–248},
+ numpages = {8},
+ keywords = {input devices, attentive user interfaces., Fitts Law, focus selection, eye tracking},
+ location = {Chania, Crete, Greece},
+ series = {ICMI ’08},
+  abstract = {We present a Fitts' Law evaluation of a number of eye tracking and manual input devices in the selection of large visual targets. We compared performance of two eye tracking techniques, manual click and dwell time click, with that of mouse and stylus. Results show eye tracking with manual click outperformed the mouse by 16\%, with dwell time click 46\% faster. However, eye tracking conditions suffered a high error rate of 11.7\% for manual click and 43\% for dwell time click conditions. After Welford correction eye tracking still appears to outperform manual input, with IPs of 13.8 bits/s for dwell time click, and 10.9 bits/s for manual click. Eye tracking with manual click provides the best tradeoff between speed and accuracy, and was preferred by 50\% of participants. Mouse and stylus had IPs of 4.7 and 4.2 respectively. However, their low error rate of 5\% makes these techniques more suitable for refined target selection.},
+  abstractsource = {OpenAlex}
+}
+
+% --------------------------------------- Dwell-Time tradeoff #3 -------------------
+@article{majaranta2006effects,
+  title={Effects of feedback and dwell time on eye typing speed and accuracy},
+  author={Majaranta, P{\"a}ivi and MacKenzie, I Scott and Aula, Anne and R{\"a}ih{\"a}, Kari-Jouko},
+  journal={Universal Access in the Information Society},
+  volume={5},
+  number={2},
+  pages={199--208},
+  year={2006},
+  publisher={Springer}
+}
+
+% ----------------------------------- Dwell-Time faster than mouse -------
+@inproceedings{SibertJacob2000,
+ author = {Sibert, Linda E. and Jacob, Robert J. K.},
+ title = {Evaluation of Eye Gaze Interaction},
+ year = {2000},
+ isbn = {1581132166},
+ publisher = {Association for Computing Machinery},
+ address = {New York, NY, USA},
+ url = {https://doi.org/10.1145/332040.332445},
+ doi = {10.1145/332040.332445},
+ booktitle = {Proceedings of the SIGCHI Conference on Human Factors in Computing Systems},
+ pages = {281–288},
+ numpages = {8},
+ keywords = {eye tracking, interaction techniques, user interfaces, eye movements},
+ location = {The Hague, The Netherlands},
+ series = {CHI ’00},
+  abstract = {Eye gaze interaction can provide a convenient and natural addition to user-computer dialogues. We have previously reported on our interaction techniques using eye gaze [10]. While our techniques seemed useful in demonstration, we now investigate their strengths and weaknesses in a controlled setting. In this paper, we present two experiments that compare an interaction technique we developed for object selection based on a where a person is looking with the most commonly used selection method using a mouse. We find that our eye gaze interaction technique is faster than selection with a mouse. The results show that our algorithm, which makes use of knowledge about how the eyes behave, preserves the natural quickness of the eye. Eye gaze interaction is a reasonable addition to computer interaction and is convenient in situations where it is important to use the hands for other tasks. It is particularly beneficial for the larger screen workspaces and virtual environments of the future, and it will become increasingly practical as eye tracker technology matures.},
+  abstractsource = {OpenAlex}
+}
+
+@article{Bednarik_Gowases_Tukiainen_2009, 
+ title={Gaze interaction enhances problem solving: Effects of dwell-time based, gaze-augmented, and mouse interaction on problem-solving strategies and user experience}, 
+ volume={3}, 
+ url={https://bop.unibe.ch/JEMR/article/view/2287}, 
+ DOI={10.16910/jemr.3.1.3}, 
+ number={1}, 
+ journal={Journal of Eye Movement Research}, 
+ author={Bednarik, Roman and Gowases, Tersia and Tukiainen, Markku}, 
+ year={2009}, 
+ month={Aug.},
+  abstract = {It is still unknown whether the very application of gaze for interaction has effects on cognitive strategies users employ and how these effects materialize. We conducted a between-subject experiment in which thirty-six participants interacted with a computerized problem-solving game using one of three interaction modalities: dwell-time, gaze-augmented interaction, and the conventional mouse. We observed how using each of the modalities affected performance, problem solving strategies, and user experience. Users with gaze-augmented interaction outperformed the other groups on several problem-solving measures, committed fewer errors, were more immersed, and had a better user experience. The results give insights to the cognitive processes during interaction using gaze and have implications on the design of eye-tracking interfaces.},
+  abstractsource = {OpenAlex}
+}
